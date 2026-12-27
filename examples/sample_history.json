@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-12-27T10:15:00Z",
+  "items": [
+    {
+      "content": "curl -H \"Authorization: Bearer [REDACTED:JWT]\" https://api.example.invalid/v1/health",
+      "createdAt": "2026-12-27T09:00:00Z",
+      "fingerprint": "176e62b88e8a407a",
+      "id": "demo-001",
+      "isPinned": true,
+      "redactionCount": 1,
+      "redactionKinds": [
+        "JWT"
+      ],
+      "source": "terminal",
+      "tags": [
+        "api",
+        "curl"
+      ],
+      "updatedAt": "2026-12-27T09:30:00Z"
+    },
+    {
+      "content": "swift test --parallel",
+      "createdAt": "2026-12-27T09:45:00Z",
+      "fingerprint": "0f61e75b1c85779d",
+      "id": "demo-002",
+      "isPinned": false,
+      "redactionCount": 0,
+      "redactionKinds": [],
+      "source": "terminal",
+      "tags": [
+        "ci",
+        "swift"
+      ],
+      "updatedAt": "2026-12-27T09:45:00Z"
+    }
+  ],
+  "schemaVersion": 1
+}

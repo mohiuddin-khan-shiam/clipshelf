@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a build issue, redaction miss, or CLI bug in clipshelf.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue. Do NOT paste real secrets or tokens.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: OS & Swift version
+      placeholder: "e.g. Ubuntu 22.04 / Swift 5.10 or macOS 14 / Swift 5.9"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce (synthetic data only)
+      render: shell
+    validations:
+      required: true

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: clipshelf
+message: "If you reference clipshelf in documentation or tooling evaluations, please cite it using this metadata."
+type: software
+authors:
+  - name: "S. M. Mohiuddin Khan Shiam"
+version: 0.1.0
+date-released: 2026-12-27
+license: MIT
+abstract: "Cross-platform Swift 5.9+ Foundation-only library and CLI for clipboard history indexing, automatic secret redaction, FNV-1a deduplication, fuzzy search, TTL pruning, and safe export."
